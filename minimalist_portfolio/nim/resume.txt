@@ -1,45 +1,94 @@
-Rukundo Joseph
-Kigali, Rwanda | +250 782 587 687 | josephrukundo2002@gmail.com
-GitHub: https://github.com/Rukundojoseph | LinkedIn: https://www.linkedin.com/in/rukundo-joseph-67b2b4238/  | Portfolio: https://josephrukundo.me/ 
-PROFILE
-Software Engineer building production systems with measurable impact across fintech, asset management, and developer platforms. Strong in full‑stack engineering, system design, and data-driven applications. Seeking graduate study in AI/Machine Learning to build intelligent, scalable systems.
-EDUCATION
-University of Kigali — B.Sc. Information Technology 
-CGPA: 3.4/4.0
-Coursework: Data Structures & Algorithms, Databases, Operating Systems, Computer Networks, Software Engineering
-Andela Technical Leadership Program (ATLP) — Software Engineering
-Selected participant; served as Team Lead, delivering production-grade projects in agile teams
-EXPERIENCE
-Assetify (Kigali) — Full-Stack Engineer
-- Built asset management platform used by organizations (e.g., Westerwelle, CMU, Norrsken); verification available upon request - Designed APIs and dashboards for asset tracking & depreciation, enabling tax optimization - Shipped mobile onboarding app (React Native, Supabase) to capture field data reliably at scale
-NoCodemy (Kigali & Korea) — Co-Founder, Engineer & Trainer
-- Co-created no-code training program; enabled non-technical learners to build and ship apps (Bubble) - Developed platform workflows and delivered hands-on, project-based training
-YouthImpact (Korea) — Engineer & Trainer
-- Delivered web/mobile features; trained high-school students (Bubble, Java) to build functional apps
-WebX / Plantris (International) — Full-Stack Engineer
-- Delivered client features and reusable templates; improved delivery speed via modular components
-SELECTED PROJECTS
-Ace Tags — Asset Label Platform (Next.js, Fabric.js, Node)
-- Designed system used to generate 1,000,000+ asset tags for real-world deployments
-East Hope Motors — Garage System (Django, React)
-- Tracked 20M+ RWF revenue; reduced losses by ~5M RWF via inventory controls
-Assetify Mobile Onboarding (React Native, Supabase)
-- Streamlined asset data capture in-field; improved accuracy and throughput
-Olleh — BNPL for Gen Z (Django, React)
-- Built core flows for flexible purchasing and payments
-BSC Data Center Management System
-- Implemented secure cable/device tagging to protect infrastructure and access
-SKILLS
-Languages: JavaScript, TypeScript, Python
-Frameworks: React, Next.js, Node.js, Express, Django, React Native
-Data: PostgreSQL, MongoDB
-Tools: Git, Docker, AWS, Supabase
-Core: System Design, REST APIs, Scalability, Performance Optimization
-LEADERSHIP & COMMUNITY
-•	Team Lead, Andela ATLP
+# Rukundo Joseph
 
-•	Open Source Contributor (Ibimanuka)
+Kigali, Rwanda  
++250 782 587 687 | josephrukundo2002@gmail.com  
+GitHub: https://github.com/Rukundojoseph  
+LinkedIn: https://www.linkedin.com/in/rukundo-joseph-67b2b4238  
+Portfolio: https://josephrukundo.me  
 
-•	Mentor/Trainer across international teams
-NOTES
-•	Private projects and client work: demos, references, and documentation available upon request
+---
+
+## PROFILE
+Software Engineer focused on backend systems and data-driven applications. Experienced in building production platforms that process, validate, and manage structured data across multiple use cases, including asset management and financial systems. Strong in API design, system reliability, and translating real-world operational needs into scalable technical solutions.
+
+---
+
+## SKILLS
+
+**Languages:** Python, TypeScript, JavaScript, SQL  
+**Backend & APIs:** Django, Node.js, Express, REST APIs  
+**Data & Systems:** Data workflows, data validation, data processing, system integrations  
+**Databases:** PostgreSQL, MongoDB  
+**Infrastructure:** Docker, AWS (S3), Supabase, Linux  
+**Tools:** Git, Bash  
+**Core:** System Design, Debugging, Performance Optimization  
+
+---
+
+## EXPERIENCE
+
+### Assetify — Software Engineer (Backend & Data Systems) | Kigali, Rwanda
+- Designed and implemented backend services and APIs to manage asset data, including tracking, validation, and reporting across multiple organizations  
+- Built a mobile onboarding system to capture and synchronize field data, with validation logic to ensure accuracy and consistency across systems  
+- Developed data workflows to process and standardize incoming asset data, improving data quality and reliability for reporting  
+- Collaborated with stakeholders to translate operational requirements into scalable system features  
+
+---
+
+### NoCodemy — Co-Founder & Engineer | Kigali & International
+- Built and scaled a training platform enabling non-technical users to develop functional applications  
+- Designed backend workflows and system logic for application deployment and automation  
+- Led technical delivery and mentored teams on building structured, production-ready systems  
+
+---
+
+### YouthImpact — Software Engineer & Trainer | Korea
+- Delivered web and mobile features while training students in software development  
+- Guided teams in building structured applications, focusing on logic, data flow, and system design  
+
+---
+
+### WebX / Plantris — Full-Stack Engineer (Contract)
+- Developed reusable backend components and data-driven features, improving system consistency and development efficiency  
+- Contributed to client projects by delivering modular and scalable functionality  
+
+---
+
+## SELECTED PROJECTS
+
+### Ace Tags — Asset Label Platform (Next.js, Node, Fabric.js)
+- Engineered a high-volume system generating 1,000,000+ asset tags, including backend logic for processing and structuring large datasets  
+
+### East Hope Motors — Inventory & Data System (Django, React)
+- Built a data-driven inventory tracking system, processing transactional data to improve visibility and reduce losses by 5M RWF  
+
+### Assetify Mobile Onboarding (React Native, Supabase)
+- Developed field data capture workflows with synchronization and validation mechanisms  
+
+### BNPL Platform (Olleh) (Django, React)
+- Implemented backend logic for payment flows and financial tracking systems  
+
+---
+
+## EDUCATION
+
+### University of Kigali — B.Sc. Information Technology
+- CGPA: 3.4  
+- Relevant Coursework: Data Structures, Databases, Operating Systems, Computer Networks  
+
+### Andela Technical Leadership Program (ATLP)
+- Selected participant; served as Team Lead in agile engineering teams  
+
+---
+
+## LEADERSHIP & COMMUNITY
+- Team Lead (Andela ATLP)  
+- Mentor & Technical Trainer across international programs  
+- Open-source contributor  
+
+---
+
+## ADDITIONAL
+- Comfortable working in Linux environments and cloud-based systems  
+- Experience collaborating with both technical and non-technical stakeholders  
+- Strong focus on building reliable, scalable systems  

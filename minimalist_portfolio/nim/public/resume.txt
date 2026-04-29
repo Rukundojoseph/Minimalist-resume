@@ -1,0 +1,94 @@
+# Rukundo Joseph
+
+Kigali, Rwanda  
++250 782 587 687 | josephrukundo2002@gmail.com  
+GitHub: https://github.com/Rukundojoseph  
+LinkedIn: https://www.linkedin.com/in/rukundo-joseph-67b2b4238  
+Portfolio: https://josephrukundo.me  
+
+---
+
+## PROFILE
+Software Engineer focused on backend systems and data-driven applications. Experienced in building production platforms that process, validate, and manage structured data across multiple use cases, including asset management and financial systems. Strong in API design, system reliability, and translating real-world operational needs into scalable technical solutions.
+
+---
+
+## SKILLS
+
+**Languages:** Python, TypeScript, JavaScript, SQL  
+**Backend & APIs:** Django, Node.js, Express, REST APIs  
+**Data & Systems:** Data workflows, data validation, data processing, system integrations  
+**Databases:** PostgreSQL, MongoDB  
+**Infrastructure:** Docker, AWS (S3), Supabase, Linux  
+**Tools:** Git, Bash  
+**Core:** System Design, Debugging, Performance Optimization  
+
+---
+
+## EXPERIENCE
+
+### Assetify — Software Engineer (Backend & Data Systems) | Kigali, Rwanda
+- Designed and implemented backend services and APIs to manage asset data, including tracking, validation, and reporting across multiple organizations  
+- Built a mobile onboarding system to capture and synchronize field data, with validation logic to ensure accuracy and consistency across systems  
+- Developed data workflows to process and standardize incoming asset data, improving data quality and reliability for reporting  
+- Collaborated with stakeholders to translate operational requirements into scalable system features  
+
+---
+
+### NoCodemy — Co-Founder & Engineer | Kigali & International
+- Built and scaled a training platform enabling non-technical users to develop functional applications  
+- Designed backend workflows and system logic for application deployment and automation  
+- Led technical delivery and mentored teams on building structured, production-ready systems  
+
+---
+
+### YouthImpact — Software Engineer & Trainer | Korea
+- Delivered web and mobile features while training students in software development  
+- Guided teams in building structured applications, focusing on logic, data flow, and system design  
+
+---
+
+### WebX / Plantris — Full-Stack Engineer (Contract)
+- Developed reusable backend components and data-driven features, improving system consistency and development efficiency  
+- Contributed to client projects by delivering modular and scalable functionality  
+
+---
+
+## SELECTED PROJECTS
+
+### Ace Tags — Asset Label Platform (Next.js, Node, Fabric.js)
+- Engineered a high-volume system generating 1,000,000+ asset tags, including backend logic for processing and structuring large datasets  
+
+### East Hope Motors — Inventory & Data System (Django, React)
+- Built a data-driven inventory tracking system, processing transactional data to improve visibility and reduce losses by 5M RWF  
+
+### Assetify Mobile Onboarding (React Native, Supabase)
+- Developed field data capture workflows with synchronization and validation mechanisms  
+
+### BNPL Platform (Olleh) (Django, React)
+- Implemented backend logic for payment flows and financial tracking systems  
+
+---
+
+## EDUCATION
+
+### University of Kigali — B.Sc. Information Technology
+- CGPA: 3.4  
+- Relevant Coursework: Data Structures, Databases, Operating Systems, Computer Networks  
+
+### Andela Technical Leadership Program (ATLP)
+- Selected participant; served as Team Lead in agile engineering teams  
+
+---
+
+## LEADERSHIP & COMMUNITY
+- Team Lead (Andela ATLP)  
+- Mentor & Technical Trainer across international programs  
+- Open-source contributor  
+
+---
+
+## ADDITIONAL
+- Comfortable working in Linux environments and cloud-based systems  
+- Experience collaborating with both technical and non-technical stakeholders  
+- Strong focus on building reliable, scalable systems  

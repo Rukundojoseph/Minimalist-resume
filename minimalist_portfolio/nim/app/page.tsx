@@ -21,6 +21,8 @@ import {
   ABOUT,
   EDUCATION,
   SKILLS,
+  TIMELINE,
+  LEADERSHIP,
 } from './data'
 import Image, { type ImageProps } from 'next/image'
 
@@ -215,6 +217,36 @@ export default function Personal() {
         variants={VARIANTS_SECTION}
         transition={TRANSITION_SECTION}
       >
+        <h3 className="mb-5 text-lg font-medium">Career Timeline</h3>
+        <ol className="relative flex flex-col space-y-4 border-l border-zinc-200 pl-5 dark:border-zinc-800">
+          {TIMELINE.map((item) => (
+            <li key={item.id} className="relative">
+              <span
+                aria-hidden
+                className="absolute -left-[27px] top-2 h-2 w-2 rounded-full bg-zinc-300 ring-4 ring-white dark:bg-zinc-600 dark:ring-zinc-950"
+              />
+              <div className="rounded-2xl bg-zinc-50/40 p-4 ring-1 ring-zinc-200/50 ring-inset dark:bg-zinc-950/40 dark:ring-zinc-800/50">
+                <p className="text-xs font-medium tracking-wide text-zinc-500 uppercase dark:text-zinc-400">
+                  {item.period}
+                </p>
+                <h4 className="mt-1 font-normal text-zinc-900 dark:text-zinc-100">
+                  {item.title}
+                </h4>
+                <ul className="mt-2 list-disc space-y-1 pl-5 text-zinc-600 dark:text-zinc-400">
+                  {item.details.map((d) => (
+                    <li key={d}>{d}</li>
+                  ))}
+                </ul>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </motion.section>
+
+      <motion.section
+        variants={VARIANTS_SECTION}
+        transition={TRANSITION_SECTION}
+      >
         <h3 className="mb-5 text-lg font-medium">Education</h3>
         <div className="flex flex-col space-y-4">
           {EDUCATION.map((item) => (
@@ -255,6 +287,23 @@ export default function Personal() {
             </div>
           ))}
         </div>
+      </motion.section>
+
+      <motion.section
+        variants={VARIANTS_SECTION}
+        transition={TRANSITION_SECTION}
+      >
+        <h3 className="mb-5 text-lg font-medium">Leadership & Community</h3>
+        <ul className="flex flex-col space-y-2">
+          {LEADERSHIP.map((item) => (
+            <li
+              key={item.id}
+              className="rounded-2xl bg-zinc-50/40 px-4 py-3 text-zinc-700 ring-1 ring-zinc-200/50 ring-inset dark:bg-zinc-950/40 dark:text-zinc-300 dark:ring-zinc-800/50"
+            >
+              {item.text}
+            </li>
+          ))}
+        </ul>
       </motion.section>
 
       {/* <motion.section
