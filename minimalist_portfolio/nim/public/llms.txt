@@ -1,0 +1,20 @@
+# Rukundo Joseph
+
+> Software Engineer (Backend & Data Systems) based in Kigali, Rwanda. Builds production platforms that process, validate, and manage structured data across asset management and financial systems.
+
+## Profile
+
+- [Resume (markdown)](https://josephrukundo.me/resume.txt)
+- [Career timeline](https://josephrukundo.me/timeline.txt)
+- [Full LLM context](https://josephrukundo.me/llms-full.txt)
+
+## Links
+
+- [Portfolio](https://josephrukundo.me)
+- [GitHub](https://github.com/Rukundojoseph)
+- [LinkedIn](https://www.linkedin.com/in/rukundo-joseph-67b2b4238)
+
+## Contact
+
+- Email: josephrukundo2002@gmail.com
+- Location: Kigali, Rwanda

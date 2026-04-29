@@ -1,0 +1,56 @@
+# Rukundo Joseph’s Experience Timeline
+
+## 2018 – 2021
+### Advanced Level Studies (Computer Science, Economics, Mathematics)
+- Completed secondary education with a focus on analytical and technical subjects  
+- Built early foundations in problem-solving, logical thinking, and computational concepts  
+
+---
+
+## 2021 – 2022
+### Software Engineering Trainee — Microverse
+- Completed a remote, full-time software engineering program  
+- Built full-stack applications while collaborating in distributed teams  
+- Strengthened skills in JavaScript, version control, and remote teamwork  
+
+---
+
+## 2022 – January 2023
+### Software Engineering Trainee / Team Lead — Andela Technical Leadership Program (ATLP)
+- Selected for a competitive engineering program focused on real-world software development  
+- Led teams in building production-grade applications using agile methodologies  
+- Developed strong foundations in backend systems, APIs, and scalable architecture  
+
+---
+
+## 2022 – December 2023
+### Software Engineer — Umurava (Fullstack Africa Job Board Project)
+- Contributed to the development of a job platform, working across both frontend and backend  
+- Built and maintained features supporting job listings, applications, and user workflows  
+- Collaborated with cross-functional teams to deliver scalable and user-focused solutions  
+
+---
+
+## 2022 – 2025
+### B.Sc. Information Technology (Part-Time) — University of Kigali
+- Self-funded university education while working full-time  
+- Focused on core areas including databases, networks, and operating systems  
+
+---
+
+## 2023 – Present
+### Independent Consultant — Software Engineering
+- Partnered with Ace Solutions Ltd. to provide technical consultation and system development  
+- Contributed to backend systems and data-driven applications, including asset management tools  
+
+---
+
+## December 2023 – Present
+### Software Engineer & Trainer — YouthImpact (International)
+- Delivered and contributed to 70+ projects for NGOs and organizations  
+- Built web and mobile applications with a focus on practical, real-world use cases  
+- Trained students across Korea, USA, and Canada in:
+  - Java (fundamentals)  
+  - Python (core programming)  
+  - Bubble (no-code application development)  
+- Mentored students to build and deploy functional applications  
